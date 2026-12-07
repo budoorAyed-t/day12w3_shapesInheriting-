@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
 
@@ -21,7 +19,7 @@ public class Main {
         Rectangle rectangle1 = new Rectangle(2, 3);
         Rectangle rectangle2 = new Rectangle(4, 6, "Red", true);
         System.out.println("\nRECTANGLES:");
-        System.out.println("Rectangle class default values:\n\"" + rectangle.toString() + ".\"");
+        System.out.println("Rectangle class default values:\n\"" + rectangle + ".\"");
         System.out.println("Rectangle 1:\n" + rectangle1 + ". Rectangle area: " + rectangle1.getArea() + ", perimeter: " + rectangle1.getPerimeter());
         System.out.println("Rectangle 2:\n" + rectangle2 + ". Rectangle area: " + rectangle2.getArea() + ", perimeter: " + rectangle2.getPerimeter());
 
@@ -29,7 +27,7 @@ public class Main {
         Square square1 = new Square(4);
         Square square2 = new Square(4, "Black", false);
         System.out.println("\nSQUARES:");
-        System.out.println("Square class default values:\n\"" + square.toString() + ".\"");
+        System.out.println("Square class default values:\n\"" + square + ".\"");
         System.out.println("Square 1:\n" + square1 + ". Square area: " + square1.getArea() + ", perimeter: " + square1.getPerimeter());
         System.out.println("Square 2:\n" + square2 + ". Square area: " + square2.getArea() + ", perimeter: " + square2.getPerimeter());
 
